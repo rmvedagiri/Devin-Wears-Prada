@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Submission: CreditFlow AI</title>
+    <style>
+        :root {
+            --aws-dark: #0f1b2a;
+            --aws-blue: #00a1c9;
+            --aws-purple: #c925d1;
+            --aws-green: #1ba148;
+            --text-main: #ffffff;
+            --text-sec: #b0b0b0;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #000;
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .slide-container {
+            width: 100%;
+            max-width: 1000px;
+            margin-bottom: 40px;
+            border: 1px solid #333;
+            box-shadow: 0 0 20px rgba(0, 161, 201, 0.2);
+        }
+        .slide {
+            background: linear-gradient(135deg, var(--aws-dark) 0%, #1a2b3c 100%);
+            aspect-ratio: 16/9;
+            padding: 40px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .slide-header {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, var(--aws-blue), var(--aws-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+        }
+        .slide-content {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: var(--text-sec);
+            display: flex;
+            gap: 20px;
+            height: 100%;
+        }
+        .column {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .box {
+            background: rgba(255,255,255,0.05);
+            border-left: 4px solid var(--aws-blue);
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 0 8px 8px 0;
+        }
+        .highlight {
+            color: var(--aws-blue);
+            font-weight: bold;
+        }
+        .tag {
+            display: inline-block;
+            background: var(--aws-purple);
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+            font-weight: bold;
+        }
+        .architecture-placeholder {
+            width: 100%;
+            height: 100%;
+            border: 2px dashed #444;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            background: rgba(0,0,0,0.3);
+            border-radius: 10px;
+            text-align: center;
+        }
+        ul { list-style-type: none; padding: 0; }
+        li { margin-bottom: 10px; position: relative; padding-left: 20px; }
+        li::before { content: "➤"; color: var(--aws-green); position: absolute; left: 0; }
+        
+        /* Footer */
+        .footer {
+            position: absolute;
+            bottom: 20px;
+            left: 40px;
+            font-size: 0.8rem;
+            color: #555;
+            width: calc(100% - 80px);
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid #333;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slide-container">
+        <div class="slide" style="text-align: center; align-items: center;">
+            <h1 style="font-size: 4rem; margin: 0; background: linear-gradient(90deg, #fff, var(--aws-blue)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">CREDITFLOW AI</h1>
+            <h2 style="color: var(--aws-purple);">The Autonomous Corporate Lending System</h2>
+            <p style="font-size: 1.5rem; margin-top: 40px;">Addressing the "Manual Fraud Detection" & "Delayed Risk Assessment" Challenge</p>
+            <div style="margin-top: 50px; display: flex; gap: 20px;">
+                <span class="tag" style="background: var(--aws-blue); font-size: 1rem; padding: 10px 20px;">Retail & Finance Track</span>
+                <span class="tag" style="background: var(--aws-green); font-size: 1rem; padding: 10px 20px;">Team: Data Avengers</span>
+            </div>
+            <div class="footer">AWS Data & AI Solution Challenge</div>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="slide">
+            <div class="slide-header">The Problem: "Stare and Compare"</div>
+            <div class="slide-content">
+                <div class="column">
+                    <h3>Why Banks are Losing Money</h3>
+                    <div class="box">
+                        <strong style="color:white">1. Data Silos</strong><br>
+                        Financial records are in SQL. Legal docs are in PDF. Market news is on the web. Humans have to manually connect them.
+                    </div>
+                    <div class="box">
+                        <strong style="color:white">2. Slow "Time-to-Decision"</strong><br>
+                        A comprehensive corporate credit check takes 3-5 days. In that time, stock prices change.
+                    </div>
+                    <div class="box" style="border-left-color: red;">
+                        <strong style="color:white">3. Governance Risks</strong><br>
+                        Ungoverned use of AI leads to PII leaks and hallucinations.
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="architecture-placeholder">
+                        <img src="human-AI-arch.png" alt="Frustrated Analyst vs AI" style="width:100%; border-radius:10px;">
+                    </div>
+                </div>
+            </div>
+            <div class="footer">Context: Manual Fraud Detection & Delayed Assessments</div>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="slide">
+            <div class="slide-header">The Solution: Multi-Agent Orchestration</div>
+            <div class="slide-content">
+                <div class="column">
+                    <p>We built a <strong>Unified Agentic System</strong> that acts as a force multiplier for loan officers.</p>
+                    <ul>
+                        <li><strong>Orchestrator Agent:</strong> Breaks down the loan application.</li>
+                        <li><strong>Analyst Agent (Structured):</strong> Queries SQL for transaction history.</li>
+                        <li><strong>Compliance Agent (Unstructured):</strong> Reads PDFs & checks Sanctions.</li>
+                        <li><strong>Risk Watchdog (Streaming):</strong> Monitors live market news.</li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <div class="architecture-placeholder" style="border:none; background:none;">
+                        <img src="runtime.png" alt="Orchestrator Diagram" style="width:100%; border-radius:10px;">
+                    </div>
+                </div>
+            </div>
+            <div class="footer">Pillar: Agents & Unification</div>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="slide">
+            <div class="slide-header">Foundation: SageMaker Lakehouse</div>
+            <div class="slide-content">
+                <div class="column">
+                    <h3>Zero-ETL & Federation</h3>
+                    <p>We don't move data; we connect it. Using <strong>SageMaker Lakehouse</strong>, we achieved:</p>
+                    <div class="box">
+                        <span class="highlight">Unification:</span>
+                        Merged "AWS Data" (Transactions) with "3rd Party Data" (Credit Bureaus) using <strong>Zero-ETL</strong> for sub-second freshness.
+                    </div>
+                    <div class="box">
+                        <span class="highlight">Open Standards:</span>
+                        All data is accessed via <strong>Iceberg REST Catalog API</strong>. No vendor lock-in. Future proof.
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="architecture-placeholder" style="border:none; background:none;">
+                        <img src="lakehouse.png" alt="SageMaker Lakehouse Architecture" style="width:100%; border-radius:10px;">
+                    </div>
+                </div>
+            </div>
+            <div class="footer">Pillar: Unification & Open Standards</div>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="slide">
+            <div class="slide-header">The Brain: AgentCore Runtime</div>
+            <div class="slide-content">
+                <div class="column">
+                    <div class="architecture-placeholder" style="border:none; background:none;">
+                        <img src="agentcore_memory.png" alt="AgentCore Memory Diagram" style="width:100%; border-radius:10px;">
+                    </div>
+                </div>
+                <div class="column">
+                    <h3>Beyond Simple Chatbots</h3>
+                    <div class="box">
+                        <span class="highlight">Episodic Memory:</span>
+                        Unlike standard LLMs, our agent uses <strong>AgentCore Memory</strong> to recall previous interactions (e.g., "Client was rejected 6 months ago").
+                    </div>
+                    <div class="box">
+                        <span class="highlight">Secure Gateway:</span>
+                        We use the <strong>Model Context Protocol (MCP)</strong> via AgentCore Gateway to securely call internal banking APIs.
+                    </div>
+                </div>
+            </div>
+            <div class="footer">Pillar: Agents & Visibility</div>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="slide">
+            <div class="slide-header">The Trust Layer: Built-in Governance</div>
+            <div class="slide-content">
+                <div class="column">
+                    <h3>"Governed AI" Strategy</h3>
+                    <ul>
+                        <li><strong>Pre-Guardrails:</strong> Amazon Bedrock Guardrails automatically <strong>redact PII</strong> (Tax IDs, SSNs) before the model sees the prompt.</li>
+                        <li><strong>Data Lineage:</strong> SageMaker Catalog tracks exactly which table and row was used to make the lending decision.</li>
+                        <li><strong>Observability:</strong> Full OTEL traces for audit compliance.</li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <div class="architecture-placeholder" style="border:none; background:none;">
+                        <img src="trust.png" alt="Bedrock Guardrails" style="width:100%; border-radius:10px;">
+                    </div>
+                </div>
+            </div>
+            <div class="footer">Pillar: Security & Visibility/Control</div>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="slide">
+            <div class="slide-header">Meeting the 5 Pillars</div>
+            <div class="slide-content">
+                <table style="width:100%; border-collapse: collapse; margin-top: 20px; font-size: 1rem;">
+                    <tr style="border-bottom: 1px solid #555; text-align: left;">
+                        <th style="padding: 15px; color: var(--aws-blue);">Pillar</th>
+                        <th style="padding: 15px; color: white;">Our Solution (AWS Service)</th>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #333;">
+                        <td style="padding: 15px;">1. Unification</td>
+                        <td style="padding: 15px;">SageMaker Lakehouse & Zero-ETL</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #333;">
+                        <td style="padding: 15px;">2. Agents</td>
+                        <td style="padding: 15px;">AgentCore Runtime & Episodic Memory</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #333;">
+                        <td style="padding: 15px;">3. Visibility</td>
+                        <td style="padding: 15px;">AgentCore Observability (OTEL Traces)</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #333;">
+                        <td style="padding: 15px;">4. Open Standards</td>
+                        <td style="padding: 15px;">Apache Iceberg REST Catalog</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 15px;">5. Security</td>
+                        <td style="padding: 15px;">Bedrock Guardrails (PII Redaction)</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="footer">Why We Win</div>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="slide" style="text-align: center; justify-content: center; align-items: center;">
+            <h1 style="color: var(--aws-green);">Time for the Demo</h1>
+            <p style="font-size: 1.5rem; max-width: 600px;">"Watch the Agents negotiate, analyze, and protect data in real-time."</p>
+            <div style="margin-top: 40px; border: 1px solid #555; padding: 20px; border-radius: 10px;">
+                <p style="margin:0; font-style: italic;">Powered by AWS Bedrock, SageMaker, and AgentCore</p>
+            </div>
+            <div class="footer">Team Data Avengers</div>
+        </div>
+    </div>
+
+</body>
+</html>
